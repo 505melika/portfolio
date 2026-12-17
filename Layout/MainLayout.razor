@@ -1,0 +1,35 @@
+@inherits LayoutComponentBase
+@inject ContentService Content
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="bar">
+    <NavLink class="brand" href="" Match="NavLinkMatch.All">
+        <span class="mark" aria-hidden="true"></span>
+        <span class="brand-name">@Content.Site.Name</span>
+    </NavLink>
+    <nav aria-label="Main">
+        <NavLink href="" Match="NavLinkMatch.All">Work</NavLink>
+        <NavLink href="about">About</NavLink>
+        <NavLink href="contact">Contact</NavLink>
+    </nav>
+</header>
+
+<main id="main">
+    @Body
+</main>
+
+<footer class="foot">
+    <span>© @DateTime.Now.Year @Content.Site.Name</span>
+    @if (!string.IsNullOrWhiteSpace(Content.Site.Email))
+    {
+        <a href="mailto:@Content.Site.Email">@Content.Site.Email</a>
+    }
+</footer>
+
+@code {
+    protected override async Task OnInitializedAsync()
+    {
+        await Content.EnsureLoadedAsync();
+    }
+}
