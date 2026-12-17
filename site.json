@@ -1,0 +1,16 @@
+{
+  "name": "Your Name",
+  "tagline": "Paintings and drawings of tiled rooms, uneasy faces and the birds that watch them.",
+  "about": [
+    "I paint and draw in oil, graphite and charcoal. The same things keep coming back: checkerboard floors and walls, rooms that feel slightly wrong, faces caught between calm and alarm, and parakeets that sit in the corner of the picture and see everything.",
+    "Replace this text with your own story: where you studied, what drives the work, and what you’re making now. Two or three short paragraphs is plenty."
+  ],
+  "facts": [
+    { "label": "Mediums", "value": "Oil, graphite, charcoal, watercolor and ink" },
+    { "label": "Based in", "value": "Your city" },
+    { "label": "Available for", "value": "Commissions, exhibitions and collaborations" }
+  ],
+  "email": "you@example.com",
+  "instagram": "",
+  "contactNote": "For commissions, prints or exhibition enquiries, send me a message and I’ll reply within a few days."
+}

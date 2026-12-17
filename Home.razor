@@ -1,0 +1,126 @@
+@page "/"
+@inject ContentService Content
+
+<PageTitle>@Content.Site.Name · Portfolio</PageTitle>
+
+@if (!_loaded)
+{
+    <p class="status" role="status">Loading the gallery…</p>
+}
+else if (Content.Error is not null)
+{
+    <section class="page narrow">
+        <h1>The gallery didn’t load</h1>
+        <p>Check that <code>data/artworks.json</code> is valid JSON, then refresh. (@Content.Error)</p>
+    </section>
+}
+else
+{
+    <section class="hero">
+        <div class="hero-text">
+            <h1>@Content.Site.Name</h1>
+            <p class="tagline">@Content.Site.Tagline</p>
+            <a class="btn" href="#work">See the work</a>
+        </div>
+
+        @if (_featured is not null)
+        {
+            <figure class="hero-art">
+                <button type="button" class="tile" aria-label="View @_featured.Title full size" @onclick="OpenFeatured">
+                    <img src="@_featured.Full" alt="@_featured.Alt" width="@_featured.Width" height="@_featured.Height" />
+                </button>
+                <figcaption>@_featured.Title, <span>@_featured.Medium</span></figcaption>
+            </figure>
+        }
+    </section>
+
+    <section id="work" class="work" aria-labelledby="work-title">
+        <div class="work-head">
+            <h2 id="work-title">Work</h2>
+            <div class="filters" role="group" aria-label="Filter by type">
+                @foreach (var c in _categories)
+                {
+                    var cat = c;
+                    <button type="button" class="chip" aria-pressed="@(cat == _filter ? "true" : "false")" @onclick="() => SetFilter(cat)">
+                        @cat <span class="count">@CountFor(cat)</span>
+                    </button>
+                }
+            </div>
+        </div>
+
+        <ul class="grid">
+            @for (var i = 0; i < _shown.Count; i++)
+            {
+                var index = i;
+                var art = _shown[i];
+                <li @key="art.Id">
+                    <button type="button" class="tile" aria-label="View @art.Title full size" @onclick="() => Open(index)">
+                        <img src="@art.Thumb" alt="@art.Alt" loading="lazy" width="@art.Width" height="@art.Height" />
+                    </button>
+                    <div class="cap">
+                        <span class="cap-title">@art.Title</span>
+                        <span class="cap-medium">@art.Medium</span>
+                    </div>
+                </li>
+            }
+        </ul>
+    </section>
+
+    @if (_open is not null)
+    {
+        <Lightbox Items="_shown" StartIndex="_open.Value" OnClose="Close" />
+    }
+}
+
+@code {
+    private const string All = "All";
+
+    private bool _loaded;
+    private string _filter = All;
+    private List<string> _categories = new() { All };
+    private List<Artwork> _shown = new();
+    private Artwork? _featured;
+    private int? _open;
+
+    protected override async Task OnInitializedAsync()
+    {
+        await Content.EnsureLoadedAsync();
+        _categories = new List<string> { All };
+        _categories.AddRange(Content.Artworks.Select(a => a.Category).Where(c => !string.IsNullOrWhiteSpace(c)).Distinct());
+        _featured = Content.Artworks.FirstOrDefault(a => a.Featured) ?? Content.Artworks.FirstOrDefault();
+        ApplyFilter();
+        _loaded = true;
+    }
+
+    private int CountFor(string cat) =>
+        cat == All ? Content.Artworks.Count : Content.Artworks.Count(a => a.Category == cat);
+
+    private void SetFilter(string cat)
+    {
+        _filter = cat;
+        ApplyFilter();
+    }
+
+    private void ApplyFilter() =>
+        _shown = _filter == All
+            ? Content.Artworks.ToList()
+            : Content.Artworks.Where(a => a.Category == _filter).ToList();
+
+    private void Open(int index) => _open = index;
+
+    private void OpenFeatured()
+    {
+        // The featured piece is always viewable, even if the current filter hides it.
+        if (_featured is null) return;
+        var at = _shown.IndexOf(_featured);
+        if (at < 0)
+        {
+            _filter = All;
+            ApplyFilter();
+            at = _shown.IndexOf(_featured);
+        }
+        _open = Math.Max(0, at);
+    }
+
+    private void Close() => _open = null;
+}

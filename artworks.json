@@ -1,0 +1,202 @@
+[
+  {
+    "id": "hollow-portrait",
+    "title": "Hollow Portrait",
+    "category": "Paintings",
+    "medium": "Oil on canvas",
+    "alt": "Painted portrait of a long-haired figure with dark hollow eyes against a blue checkerboard wall.",
+    "width": 960,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "beetle-mask",
+    "title": "Beetle Mask",
+    "category": "Paintings",
+    "medium": "Oil on oval panel",
+    "alt": "A pale human face set in the body of a blue beetle, with raised arms and legs, on a green oval panel covered in curling patterns.",
+    "width": 829,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "checkered-shirt",
+    "title": "Checkered Shirt",
+    "category": "Drawings",
+    "medium": "Graphite on red paper",
+    "alt": "Profile drawing of a short-haired figure in a checkerboard top, in black on red paper.",
+    "width": 898,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "curtained-room",
+    "title": "The Curtained Room",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Pencil drawing of a bare room with heavy curtains, a bedframe, a stool and a tiled floor.",
+    "width": 590,
+    "height": 640,
+    "featured": false
+  },
+  {
+    "id": "eyes-in-the-hair",
+    "title": "Eyes in the Hair",
+    "category": "Paintings",
+    "medium": "Oil on panel",
+    "alt": "Painted portrait of a pale woman with closed, lashed eyes whose hair is a mass of worm-like tendrils, each with an eye.",
+    "width": 904,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "seven-birds",
+    "title": "Seven Birds",
+    "category": "Drawings",
+    "medium": "Charcoal on red paper",
+    "alt": "A checkerboard grid melting down into drips, with a face in the middle and seven parakeets lined up along the bottom, on red paper.",
+    "width": 926,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "nasty-blast",
+    "title": "Nasty Blast",
+    "category": "Paintings",
+    "medium": "Watercolor and ink",
+    "alt": "A grimy tiled bathroom with a pink shower and toilet, a yellow parakeet perched on a pipe, and the words Nasty Blast scrawled on the wall.",
+    "width": 590,
+    "height": 826,
+    "featured": false
+  },
+  {
+    "id": "the-reader",
+    "title": "The Reader",
+    "category": "Paintings",
+    "medium": "Mixed media on paper",
+    "alt": "A barefoot figure in a feathered headdress holds up a book in a blue and white checkerboard room, beside a mounted antlered head.",
+    "width": 590,
+    "height": 868,
+    "featured": true
+  },
+  {
+    "id": "checkerboard-bedroom",
+    "title": "Checkerboard Bedroom",
+    "category": "Drawings",
+    "medium": "Charcoal",
+    "alt": "Charcoal drawing of a bedroom with two checkerboard panels on the wall and a checkered floor.",
+    "width": 590,
+    "height": 580,
+    "featured": false
+  },
+  {
+    "id": "parakeet-detail",
+    "title": "Parakeet (detail)",
+    "category": "Paintings",
+    "medium": "Oil on canvas",
+    "alt": "Close-up of a yellow-green parakeet perched on folds of painted fabric against a dark background.",
+    "width": 960,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "behind-the-grid",
+    "title": "Behind the Grid",
+    "category": "Paintings",
+    "medium": "Oil on canvas",
+    "alt": "Three pale, wide-eyed heads on long drooping bodies, seen through a red and grey grid.",
+    "width": 590,
+    "height": 771,
+    "featured": false
+  },
+  {
+    "id": "portrait-i",
+    "title": "Portrait I",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Soft graphite portrait of a tired-eyed figure with long hair, smudged into the paper.",
+    "width": 579,
+    "height": 626,
+    "featured": false
+  },
+  {
+    "id": "tiled-corner",
+    "title": "Tiled Corner",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Pencil drawing of a corner of a room with a black and white tiled floor and a wall of thin vertical lines.",
+    "width": 590,
+    "height": 449,
+    "featured": false
+  },
+  {
+    "id": "still-life-with-sphere",
+    "title": "Still Life with Sphere",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Still life of draped cloth, a tin can, boxes and a sphere on a checkered floor, lit by rays of light.",
+    "width": 590,
+    "height": 713,
+    "featured": false
+  },
+  {
+    "id": "the-visitor",
+    "title": "The Visitor",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Pencil drawing of an older man in a powdered wig and coat leaning on a block, with a young girl looking up at him.",
+    "width": 960,
+    "height": 1137,
+    "featured": false
+  },
+  {
+    "id": "folded-figure",
+    "title": "Folded Figure (detail)",
+    "category": "Paintings",
+    "medium": "Oil on canvas",
+    "alt": "Close-up of a painted curled-up figure, in layered blues, creams and pinks.",
+    "width": 960,
+    "height": 1280,
+    "featured": false
+  },
+  {
+    "id": "crumbling-hall",
+    "title": "Crumbling Hall",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Pencil drawing of a ruined hall with cracked, peeling walls and a stairway in the corner.",
+    "width": 590,
+    "height": 595,
+    "featured": false
+  },
+  {
+    "id": "portrait-ii",
+    "title": "Portrait II",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Graphite portrait of a figure with heavy-lidded eyes and wavy hair, fading into the paper.",
+    "width": 590,
+    "height": 686,
+    "featured": false
+  },
+  {
+    "id": "nasty-blast-study",
+    "title": "Nasty Blast (study)",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Pencil study of a tiled wall with a small wooden door and the words Nasty Blast scrawled on the tiles.",
+    "width": 590,
+    "height": 635,
+    "featured": false
+  },
+  {
+    "id": "portrait-iii",
+    "title": "Portrait III",
+    "category": "Drawings",
+    "medium": "Graphite",
+    "alt": "Graphite portrait of a figure in three-quarter view, with smudged shadows and loose hair.",
+    "width": 590,
+    "height": 608,
+    "featured": false
+  }
+]

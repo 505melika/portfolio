@@ -1,0 +1,27 @@
+@page "/contact"
+@inject ContentService Content
+
+<PageTitle>Contact · @Content.Site.Name</PageTitle>
+
+<section class="page narrow">
+    <h1>Contact</h1>
+    @if (!string.IsNullOrWhiteSpace(Content.Site.ContactNote))
+    {
+        <p class="lead">@Content.Site.ContactNote</p>
+    }
+
+    <div class="contact-links">
+        @if (!string.IsNullOrWhiteSpace(Content.Site.Email))
+        {
+            <a class="btn" href="mailto:@Content.Site.Email">Email @Content.Site.Email</a>
+        }
+        @if (!string.IsNullOrWhiteSpace(Content.Site.Instagram))
+        {
+            <a class="btn btn-quiet" href="@Content.Site.Instagram" target="_blank" rel="noopener noreferrer">Instagram</a>
+        }
+    </div>
+</section>
+
+@code {
+    protected override async Task OnInitializedAsync() => await Content.EnsureLoadedAsync();
+}

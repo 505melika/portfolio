@@ -1,0 +1,31 @@
+@page "/about"
+@inject ContentService Content
+
+<PageTitle>About · @Content.Site.Name</PageTitle>
+
+<section class="page about">
+    <div class="about-text">
+        <h1>About</h1>
+        @foreach (var paragraph in Content.Site.About)
+        {
+            <p>@paragraph</p>
+        }
+    </div>
+
+    @if (Content.Site.Facts.Count > 0)
+    {
+        <dl class="facts">
+            @foreach (var fact in Content.Site.Facts)
+            {
+                <div>
+                    <dt>@fact.Label</dt>
+                    <dd>@fact.Value</dd>
+                </div>
+            }
+        </dl>
+    }
+</section>
+
+@code {
+    protected override async Task OnInitializedAsync() => await Content.EnsureLoadedAsync();
+}
